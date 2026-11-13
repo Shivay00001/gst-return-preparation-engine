@@ -1,0 +1,3 @@
+{"period": "2026-10", "filing_date": "2026-11-20", "turnover_cr": 1.0,
+ "sales": [{"desc": "Consulting", "taxable": 100000, "rate": 18, "place": "intra"}],
+ "purchases": [{"desc": "Software", "taxable": 50000, "rate": 18, "place": "intra"}]}
