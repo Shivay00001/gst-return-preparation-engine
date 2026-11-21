@@ -1,5 +1,7 @@
 # GST Return Preparation Engine
 
+Built by [VisionQuantech](https://visionquantech.com) — AI agents, apps & tools for small businesses.
+
 GSTR-1 (outward supplies, due 11th) + GSTR-3B (due 20th) summary builder: sales/purchase lines (taxable value, CGST/SGST/IGST rates 0/5/12/18/28, place of supply, reverse-charge flag) -> output tax, ITC available, net payable, late fee (Sec 47) and interest (Sec 50, 18% p.a.). Export summary JSON/CSV.
 
 ## Run
